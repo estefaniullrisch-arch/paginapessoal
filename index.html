@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>estefani-formulario</title>
+       <style> 
+        body{
+	font-family: Arial, sans-serif;
+	background-color: #B0E0E6;
+	padding: 20px;
+}
 
+.caixa-formulario{
+	width: 400px;
+	margin: 0 auto;
+	
+	background-color: #ffffff;
+	border: 1px solid #cccccc;
+	padding: 25px;
+}
+h1{
+	text-align: center;
+	color: #333;
+}
+
+p{
+	text-align: center;
+	color: #555;
+}
+label,
+input,
+textarea,
+button{
+	display:block;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+input,
+textarea {
+	padding: 8px;
+}
+button{
+	margin-top: 20px;
+	padding: 10px;
+}
+
+       </style>
+    </head>
+    <body>
+        	<div class="caixa-formulario">
+	
+	    <h1>Formulário</h1>
+		<p>Deixe aqui a sua Dúvida</p>
+		
+		<form>
+		<label for="nome-usuario"> 1.Nome:</label>
+		<input type="text" id="nome-usuario" placeholder="digite aqui seu nome...">
+		
+		<form>
+		<label for="e-mail"> 2.E-mail:</label>
+		<input type="text" id="e-mail" placeholder="digite aqui seu e-mail...">
+		
+		<label for="msg-usuario"> 3. Mensagens:</label>
+		<textarea id="msg-usuario"></textarea>
+		
+		<button type="submit">Enviar</button>
+		
+		</form>
+		    </div>
+		</body>
+    </body>
+
+</html> 
